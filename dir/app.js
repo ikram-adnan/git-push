@@ -1,0 +1,1 @@
+console.log("javaScript in directory")
